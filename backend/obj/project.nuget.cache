@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Fw50MkmTCm0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Fariz Irza\\Coding\\belajar-docker\\backend\\Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Fariz Irza\\.nuget\\packages\\npgsql\\10.0.4\\npgsql.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
